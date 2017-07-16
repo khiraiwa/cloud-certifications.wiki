@@ -13,3 +13,21 @@
 * Cloudデザインパターン
   http://aws.clouddesignpattern.org/index.php/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8  
   書籍版は改訂版が出ている
+* ホワイトペーパー  
+  https://aws.amazon.com/jp/whitepapers/?nc1=h_ls
+  + クラウド向けのアーキテクチャ: AWS のベストプラクティス  
+    https://d0.awsstatic.com/whitepapers/AWS_Cloud_Best_Practices.pdf
+  + AWS セキュリティのベストプラクティス  
+    https://d0.awsstatic.com/whitepapers/Security/AWS_Security_Best_Practices.pdf
+  + アマゾン ウェブ サービス: セキュリティプロセスの概要  
+    http://d0.awsstatic.com/whitepapers/Security/AWS%20Security%20Whitepaper.pdf
+  + AWS による優れた設計のフレームワーク  
+    https://d0.awsstatic.com/whitepapers/architecture/AWS_Well-Architected_Framework.pdf
+  + AWS での開発とテスト  
+    http://media.amazonwebservices.com/AWS_Development_Test_Environments.pdf
+  + AWS を用いたバックアップおよびリカバリのアプローチ  
+    https://d0.awsstatic.com/whitepapers/Backup_Archive_and_Restore_Approaches_Using_AWS.pdf
+  + Amazon Virtual Private Cloud の接続オプション  
+    http://media.amazonwebservices.com/AWS_Amazon_VPC_Connectivity_Options.pdf
+  + AWS 料金体系の仕組み  
+    http://d0.awsstatic.com/whitepapers/aws_pricing_overview.pdf
