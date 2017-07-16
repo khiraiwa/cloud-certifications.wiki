@@ -31,5 +31,5 @@
     http://media.amazonwebservices.com/AWS_Amazon_VPC_Connectivity_Options.pdf
   + AWS 料金体系の仕組み  
     http://d0.awsstatic.com/whitepapers/aws_pricing_overview.pdf
-* アソシエイト試験専用の qwikLABS クエスト
+* アソシエイト試験専用の qwikLABS クエスト  
   https://qwiklabs.com/quests/10?locale=en
