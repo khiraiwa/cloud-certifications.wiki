@@ -1,5 +1,12 @@
 # 概要
 
+* 試験時間: 80 分間
+* 模擬試験受験料: 2,160 円
+* 本試験受験料:  16,200　円
+* 2 年ごとに再認定が必要。80 分間で、料金は 8100円
+
+# 勉強用リソース
+
 * 試験ガイド（ブループリント）  
   https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/
 * 書籍
