@@ -2,6 +2,11 @@
 
 * 試験ガイド（ブループリント）  
   https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/
+* 書籍
+  + Amazon Web Service クラウドデザインパターン設計ガイド　改訂版  
+    下のCloudデザインパターンでOK.
+  + Amazon Web Services クラウドデザインパターン実装ガイド　改訂版
+    下のCloudデザインパターンでOK.
 * Black Belt  
   https://aws.amazon.com/jp/aws-jp-introduction/
 * Cloudデザインパターン
