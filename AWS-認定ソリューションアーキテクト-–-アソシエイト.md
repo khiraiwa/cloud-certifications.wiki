@@ -17,7 +17,7 @@
   + Amazon Web Services クラウドデザインパターン実装ガイド　改訂版
     下のCloudデザインパターンと同一の内容か.
 * Black Belt  
-  基本、これを読み込む。
+  基本、これを読み込む。  
   https://aws.amazon.com/jp/aws-jp-introduction/
 * Cloudデザインパターン
   http://aws.clouddesignpattern.org/index.php/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8  
