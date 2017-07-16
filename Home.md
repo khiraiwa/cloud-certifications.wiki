@@ -1,3 +1,5 @@
 Welcome to the cloud-certification wiki!
 
-テスト
+# AWS 認定ソリューションアーキテクト – アソシエイト
+
+https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/
