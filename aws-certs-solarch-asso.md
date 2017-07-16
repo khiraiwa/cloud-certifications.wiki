@@ -7,6 +7,7 @@
     下のCloudデザインパターンでOK.
   + Amazon Web Services クラウドデザインパターン実装ガイド　改訂版
     下のCloudデザインパターンでOK.
+  + Amazon Web Services　定番業務システム12パターン設計ガイド
 * Black Belt  
   https://aws.amazon.com/jp/aws-jp-introduction/
 * Cloudデザインパターン
