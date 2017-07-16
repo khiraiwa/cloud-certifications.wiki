@@ -3,17 +3,20 @@
 * 試験ガイド（ブループリント）  
   https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/
 * 書籍
+  + Amazon Web Services　定番業務システム12パターン設計ガイド  
+    かなり評判がいいみたい。
   + Amazon Web Service クラウドデザインパターン設計ガイド　改訂版  
-    下のCloudデザインパターンでOK.
+    下のCloudデザインパターンと同一の内容か.
   + Amazon Web Services クラウドデザインパターン実装ガイド　改訂版
-    下のCloudデザインパターンでOK.
-  + Amazon Web Services　定番業務システム12パターン設計ガイド
+    下のCloudデザインパターンと同一の内容か.
 * Black Belt  
+  基本、これを読み込む。
   https://aws.amazon.com/jp/aws-jp-introduction/
 * Cloudデザインパターン
   http://aws.clouddesignpattern.org/index.php/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8  
   書籍版は改訂版が出ている
 * ホワイトペーパー  
+  ブループリントによると、下記を参照するといいとのこと。  
   https://aws.amazon.com/jp/whitepapers/?nc1=h_ls
   + クラウド向けのアーキテクチャ: AWS のベストプラクティス  
     https://d0.awsstatic.com/whitepapers/AWS_Cloud_Best_Practices.pdf
@@ -32,4 +35,5 @@
   + AWS 料金体系の仕組み  
     http://d0.awsstatic.com/whitepapers/aws_pricing_overview.pdf
 * アソシエイト試験専用の qwikLABS クエスト  
+  オンラインで無料でAWSを触って勉強できるみたい。
   https://qwiklabs.com/quests/10?locale=en
