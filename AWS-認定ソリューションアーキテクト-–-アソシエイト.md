@@ -50,7 +50,7 @@
   + 監視と通知
     + CloudWatch  
       [Amazon CloudWatch](https://d0.awsstatic.com/webinars/jp/pdf/services/20160706_AWS_BlackBelt-CloudWatch.pdf)
-    + SNS
+    + SNS, SQS
       + [Amazon SNS Amazon SNS/SQS](https://d0.awsstatic.com/webinars/jp/pdf/services/20160120_aws-blackbelt-sqs-sns-public.pdf)
       + [Amazon SNS モバイルプッシュ通知](https://d0.awsstatic.com/webinars/jp/pdf/services/20150311_AWS-Black-Belt-SNSMobilePush-public.pdf)
   + 拡張性、分散、並列処理
@@ -60,17 +60,25 @@
       + [Elastic Load Balancing ELBを評価するためのベストプラクティス](http://d36cz9buwru1tt.cloudfront.net/jp/documentation/BestPracticesInEvaluatingELB-ja-final.pdf)
     + Auto Scaling  
       [Auto Scaling](https://d0.awsstatic.com/webinars/jp/pdf/services/20170315_AWS-BlackBelt-AutoScaling.pdf)
-    + SQS  
-      [Amazon SQS Amazon SNS/SQS](https://d0.awsstatic.com/webinars/jp/pdf/services/20160120_aws-blackbelt-sqs-sns-public.pdf)
-    + SWF
+    + SWF  
+      [Amazon Simple Workflow Service (SWF)](https://d0.awsstatic.com/webinars/jp/pdf/services/20140625_AWS-BlackBelt-SWF_public.pdf)
   + DNSとコンテンツ配信
     + Route 53  
       [Amazon Route53](https://d0.awsstatic.com/webinars/jp/pdf/services/20160113_aws-blackbelt-route53-public.pdf)
     + CloudFront
+      + [Amazon CloudFront](https://d0.awsstatic.com/webinars/jp/pdf/services/20160127_aws-blackbelt-cloudfront-public.pdf)
+      + [Amazon CloudFront Flash Media Server on AWS](https://d0.awsstatic.com/webinars/jp/pdf/services/20120423_AWS-Meister-Reloaded-FMSonAWS-public.pdf)
+      + [Amazon CloudFront CloudFront 上限緩和申請 計算方法＆申請手順])(https://d0.awsstatic.com/International/ja_JP/doc/CloudFront-Limit-Increase2-jp.pdf)
+      + [Amazon CloudFront まだ間に合う! Amazon CloudFront で ATS 対応](https://d0.awsstatic.com/webinars/jp/pdf/services/20161116_AWS-BlackBelt-CloudFront-ATS.pdf)
   + プロビジョニング、デプロイ、構成管理
-    + CloudFormation
+    + CloudFormation  
+      [AWS CloudFormation](https://d0.awsstatic.com/webinars/jp/pdf/services/20161124-AWS-BlackBelt-CloudFormation.pdf)
     + Beanstalk
+      [AWS Elastic Beanstalk](https://d0.awsstatic.com/webinars/jp/pdf/services/20170111_AWS-Blackbelt-Elastic-Beanstalk.pdf)
     + OpsWorks
+      [AWS OpsWorks AWS OpsWorksのご紹介](https://d0.awsstatic.com/webinars/jp/pdf/services/OpsWorksIntroduction_20130625.pdf)
+    + [AWS OpsWorks](https://d0.awsstatic.com/webinars/jp/pdf/services/20170201-AWS-Blackbelt-OpsWorks.pdf)
+    + [AWS OpsWorks ハンズオン](https://d0.awsstatic.com/webinars/jp/pdf/training/OpsWorks-handson-20140612.pdf)
   + 料金モデル
     + オンデマンドインスタンス
     + リザーブドインスタンス  
