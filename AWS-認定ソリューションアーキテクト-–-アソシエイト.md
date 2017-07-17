@@ -76,5 +76,5 @@
   + AWS 料金体系の仕組み  
     http://d0.awsstatic.com/whitepapers/aws_pricing_overview.pdf
 * アソシエイト試験専用の qwikLABS クエスト  
-  オンラインで無料でAWSを触って勉強できるみたい。  
+  オンラインで一部無料でAWSを触って勉強できるみたい。  
   https://qwiklabs.com/quests/10?locale=en
