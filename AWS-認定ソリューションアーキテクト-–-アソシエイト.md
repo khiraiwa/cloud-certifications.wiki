@@ -21,7 +21,8 @@
   基本、これを読み込む。  
   https://aws.amazon.com/jp/aws-jp-introduction/
   + IAM  
-    [Identity and Access Management (IAM)](https://d0.awsstatic.com/webinars/jp/pdf/services/20160921_AWS-BlackBelt-IAM.pdf)
+    + [Identity and Access Management (IAM)](https://d0.awsstatic.com/webinars/jp/pdf/services/20160921_AWS-BlackBelt-IAM.pdf)
+    + [AWSサービスの権限管理](https://d0.awsstatic.com/webinars/jp/pdf/solution-casestudy/20160621_AWS-BlackBelt-Authority-public.pdf)
   + VPC
     + [Amazon VPC](https://d0.awsstatic.com/webinars/jp/pdf/services/20170412_AWS-BlackBelt-VPC.pdf)
     + [Amazon VPC VPN接続設定 参考資料](https://d0.awsstatic.com/webinars/jp/pdf/misc/VPNConnectionInstruction-20141225.pdf)
@@ -53,6 +54,7 @@
     + SNS, SQS
       + [Amazon SNS Amazon SNS/SQS](https://d0.awsstatic.com/webinars/jp/pdf/services/20160120_aws-blackbelt-sqs-sns-public.pdf)
       + [Amazon SNS モバイルプッシュ通知](https://d0.awsstatic.com/webinars/jp/pdf/services/20150311_AWS-Black-Belt-SNSMobilePush-public.pdf)
+    + [これで完璧、AWS の運用監視](https://d0.awsstatic.com/webinars/jp/pdf/training/WebinarForBeginners/20151225-AWS-Monitoring.pdf)
   + 拡張性、分散、並列処理
     + ELB
       + [Elastic Load Balancing](https://d0.awsstatic.com/webinars/jp/pdf/services/20161012_AWS-BlackBelt-ELBUpdate.pdf)
@@ -70,6 +72,7 @@
       + [Amazon CloudFront Flash Media Server on AWS](https://d0.awsstatic.com/webinars/jp/pdf/services/20120423_AWS-Meister-Reloaded-FMSonAWS-public.pdf)
       + [Amazon CloudFront CloudFront 上限緩和申請 計算方法＆申請手順](https://d0.awsstatic.com/International/ja_JP/doc/CloudFront-Limit-Increase2-jp.pdf)
       + [Amazon CloudFront まだ間に合う! Amazon CloudFront で ATS 対応](https://d0.awsstatic.com/webinars/jp/pdf/services/20161116_AWS-BlackBelt-CloudFront-ATS.pdf)
+      + [AWS クラウドでの CDN 活用-動画配信編](https://d0.awsstatic.com/webinars/jp/pdf/solution-casestudy/awscdn-20121029.pdf)
   + プロビジョニング、デプロイ、構成管理
     + CloudFormation  
       [AWS CloudFormation](https://d0.awsstatic.com/webinars/jp/pdf/services/20161124-AWS-BlackBelt-CloudFormation.pdf)
@@ -79,7 +82,15 @@
       + [AWS OpsWorks AWS OpsWorksのご紹介](https://d0.awsstatic.com/webinars/jp/pdf/services/OpsWorksIntroduction_20130625.pdf)
       + [AWS OpsWorks](https://d0.awsstatic.com/webinars/jp/pdf/services/20170201-AWS-Blackbelt-OpsWorks.pdf)
       + [AWS OpsWorks ハンズオン](https://d0.awsstatic.com/webinars/jp/pdf/training/OpsWorks-handson-20140612.pdf)
+      + [Provisioning & Deploy on AWS](https://d0.awsstatic.com/webinars/jp/pdf/solution-casestudy/20140702_AWS-BlackBelt-Deploy-public.pdf)
+    + [AWS 上での Web アプリケーションデプロイ](https://d0.awsstatic.com/webinars/jp/pdf/misc/Deploy_web_application_for_AWS_20130506.pdf)
+    + [AWS のプロビジョニングからデプロイまで](https://d0.awsstatic.com/webinars/jp/pdf/training/WebinarForBeginners/20151021_AWS_Beginner_Deploy.pdf)
   + 料金モデル
+    + [コストの観点から見るAWSアカウント管理](https://d0.awsstatic.com/webinars/jp/pdf/solution-casestudy/20160719_AWS-BlackBelt-financial_account_mgnt.pdf)
+    + [AWS Billing について](https://d0.awsstatic.com/webinars/jp/pdf/solution-casestudy/20140226_AWS-Meister-reGenerate-Billing-Public.pdf)
+    + [AWS の課金体系](https://d0.awsstatic.com/webinars/jp/pdf/solution-casestudy/aws-price-20140801.pdf)
+    + [AWS Simple Monthly Calculator 使用方法](https://d0.awsstatic.com/webinars/jp/pdf/solution-casestudy/aws_simple_monthly_calculator_20130910.pdf)
+    + [AWS 料金の見積り方法](https://d0.awsstatic.com/webinars/jp/pdf/training/WebinarForBeginners/20150519_billing.pdf)
     + オンデマンドインスタンス
     + リザーブドインスタンス  
       [Amazon EC2 リザーブドインスタンス](https://d0.awsstatic.com/webinars/jp/pdf/services/20161011_AWS-BlackBelt-cost-reduction.pdf)
