@@ -20,6 +20,39 @@
 * Black Belt  
   基本、これを読み込む。  
   https://aws.amazon.com/jp/aws-jp-introduction/
+  + IAM
+  + VPC
+  + コンピューティング
+    + EC2
+    + AMI
+    + EBS
+    + インスタンスストア
+  + ストレージ
+    + S3
+    + Glacier
+  + データベース
+    + RDS
+    + ElastiCache
+    + DynamoDB
+  + 監視と通知
+    + CloudWatch
+    + SNS
+  + 拡張性、分散、並列処理
+    + ELB
+    + Auto Scaling
+    + SQS
+    + SWF
+  + DNSとコンテンツ配信
+    + Route 53
+    + CloudFront
+  + プロビジョニング、デプロイ、構成管理
+    + CloudFormation
+    + Beanstalk
+    + OpsWorks
+  + 料金モデル
+    + オンデマンドインスタンス
+    + リザーブドインスタンス
+    + スポットインスタンス
 * Cloudデザインパターン
   http://aws.clouddesignpattern.org/index.php/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8  
   書籍版は改訂版が出ている
