@@ -20,6 +20,8 @@
 * Black Belt  
   基本、これを読み込む。  
   https://aws.amazon.com/jp/aws-jp-introduction/
+  + リージョン、アベイラビリティゾーン
+    [AWSで実現するDisaster Recovery](https://d0.awsstatic.com/webinars/jp/pdf/services/20170131_AWS-BlackBelt_DisasterRecovery-public.pdf)
   + IAM  
     + [Identity and Access Management (IAM)](https://d0.awsstatic.com/webinars/jp/pdf/services/20160921_AWS-BlackBelt-IAM.pdf)
     + [AWSサービスの権限管理](https://d0.awsstatic.com/webinars/jp/pdf/solution-casestudy/20160621_AWS-BlackBelt-Authority-public.pdf)
