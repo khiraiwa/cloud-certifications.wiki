@@ -20,7 +20,7 @@
 * Black Belt  
   基本、これを読み込む。  
   https://aws.amazon.com/jp/aws-jp-introduction/
-  + リージョン、アベイラビリティゾーン
+  + リージョン、アベイラビリティゾーン  
     [AWSで実現するDisaster Recovery](https://d0.awsstatic.com/webinars/jp/pdf/services/20170131_AWS-BlackBelt_DisasterRecovery-public.pdf)
   + IAM  
     + [Identity and Access Management (IAM)](https://d0.awsstatic.com/webinars/jp/pdf/services/20160921_AWS-BlackBelt-IAM.pdf)
@@ -78,7 +78,7 @@
   + プロビジョニング、デプロイ、構成管理
     + CloudFormation  
       [AWS CloudFormation](https://d0.awsstatic.com/webinars/jp/pdf/services/20161124-AWS-BlackBelt-CloudFormation.pdf)
-    + Beanstalk
+    + Beanstalk  
       [AWS Elastic Beanstalk](https://d0.awsstatic.com/webinars/jp/pdf/services/20170111_AWS-Blackbelt-Elastic-Beanstalk.pdf)
     + OpsWorks  
       + [AWS OpsWorks AWS OpsWorksのご紹介](https://d0.awsstatic.com/webinars/jp/pdf/services/OpsWorksIntroduction_20130625.pdf)
