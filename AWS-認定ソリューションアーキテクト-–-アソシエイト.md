@@ -21,9 +21,13 @@
   基本、これを読み込む。  
   https://aws.amazon.com/jp/aws-jp-introduction/
   + IAM
+    [Identity and Access Management (IAM)](https://d0.awsstatic.com/webinars/jp/pdf/services/20160921_AWS-BlackBelt-IAM.pdf)
   + VPC
+    + [Amazon VPC](https://d0.awsstatic.com/webinars/jp/pdf/services/20170412_AWS-BlackBelt-VPC.pdf)
+    + [Amazon VPC VPN接続設定 参考資料](https://d0.awsstatic.com/webinars/jp/pdf/misc/VPNConnectionInstruction-20141225.pdf)
   + コンピューティング
-    + EC2
+    + EC2  
+      + [Amazon EC2](https://d0.awsstatic.com/webinars/jp/pdf/services/20170405_AWS-BlackBelt-EC2.pdf)
     + AMI
     + EBS
     + インスタンスストア
@@ -43,7 +47,8 @@
     + SQS
     + SWF
   + DNSとコンテンツ配信
-    + Route 53
+    + Route 53  
+      [Amazon Route53](https://d0.awsstatic.com/webinars/jp/pdf/services/20160113_aws-blackbelt-route53-public.pdf)
     + CloudFront
   + プロビジョニング、デプロイ、構成管理
     + CloudFormation
@@ -51,8 +56,10 @@
     + OpsWorks
   + 料金モデル
     + オンデマンドインスタンス
-    + リザーブドインスタンス
+    + リザーブドインスタンス  
+      [Amazon EC2 リザーブドインスタンス](https://d0.awsstatic.com/webinars/jp/pdf/services/20161011_AWS-BlackBelt-cost-reduction.pdf)
     + スポットインスタンス
+      [Amazon EC2 スポットインスタンス](https://d0.awsstatic.com/webinars/jp/pdf/services/20161109_AWS-BlackBelt-SpotInstances_public_1121_update.pdf)
 * Cloudデザインパターン
   http://aws.clouddesignpattern.org/index.php/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8  
   書籍版は改訂版が出ている
