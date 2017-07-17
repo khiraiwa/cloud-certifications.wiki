@@ -68,17 +68,17 @@
     + CloudFront
       + [Amazon CloudFront](https://d0.awsstatic.com/webinars/jp/pdf/services/20160127_aws-blackbelt-cloudfront-public.pdf)
       + [Amazon CloudFront Flash Media Server on AWS](https://d0.awsstatic.com/webinars/jp/pdf/services/20120423_AWS-Meister-Reloaded-FMSonAWS-public.pdf)
-      + [Amazon CloudFront CloudFront 上限緩和申請 計算方法＆申請手順])(https://d0.awsstatic.com/International/ja_JP/doc/CloudFront-Limit-Increase2-jp.pdf)
+      + [Amazon CloudFront CloudFront 上限緩和申請 計算方法＆申請手順](https://d0.awsstatic.com/International/ja_JP/doc/CloudFront-Limit-Increase2-jp.pdf)
       + [Amazon CloudFront まだ間に合う! Amazon CloudFront で ATS 対応](https://d0.awsstatic.com/webinars/jp/pdf/services/20161116_AWS-BlackBelt-CloudFront-ATS.pdf)
   + プロビジョニング、デプロイ、構成管理
     + CloudFormation  
       [AWS CloudFormation](https://d0.awsstatic.com/webinars/jp/pdf/services/20161124-AWS-BlackBelt-CloudFormation.pdf)
     + Beanstalk
       [AWS Elastic Beanstalk](https://d0.awsstatic.com/webinars/jp/pdf/services/20170111_AWS-Blackbelt-Elastic-Beanstalk.pdf)
-    + OpsWorks
-      [AWS OpsWorks AWS OpsWorksのご紹介](https://d0.awsstatic.com/webinars/jp/pdf/services/OpsWorksIntroduction_20130625.pdf)
-    + [AWS OpsWorks](https://d0.awsstatic.com/webinars/jp/pdf/services/20170201-AWS-Blackbelt-OpsWorks.pdf)
-    + [AWS OpsWorks ハンズオン](https://d0.awsstatic.com/webinars/jp/pdf/training/OpsWorks-handson-20140612.pdf)
+    + OpsWorks  
+      + [AWS OpsWorks AWS OpsWorksのご紹介](https://d0.awsstatic.com/webinars/jp/pdf/services/OpsWorksIntroduction_20130625.pdf)
+      + [AWS OpsWorks](https://d0.awsstatic.com/webinars/jp/pdf/services/20170201-AWS-Blackbelt-OpsWorks.pdf)
+      + [AWS OpsWorks ハンズオン](https://d0.awsstatic.com/webinars/jp/pdf/training/OpsWorks-handson-20140612.pdf)
   + 料金モデル
     + オンデマンドインスタンス
     + リザーブドインスタンス  
