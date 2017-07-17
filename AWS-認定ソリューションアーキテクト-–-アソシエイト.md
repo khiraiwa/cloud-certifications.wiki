@@ -20,7 +20,7 @@
 * Black Belt  
   基本、これを読み込む。  
   https://aws.amazon.com/jp/aws-jp-introduction/
-  + IAM
+  + IAM  
     [Identity and Access Management (IAM)](https://d0.awsstatic.com/webinars/jp/pdf/services/20160921_AWS-BlackBelt-IAM.pdf)
   + VPC
     + [Amazon VPC](https://d0.awsstatic.com/webinars/jp/pdf/services/20170412_AWS-BlackBelt-VPC.pdf)
@@ -29,22 +29,39 @@
     + EC2  
       + [Amazon EC2](https://d0.awsstatic.com/webinars/jp/pdf/services/20170405_AWS-BlackBelt-EC2.pdf)
     + AMI
-    + EBS
-    + インスタンスストア
+    + インスタンスストア, EBS  
+      + [Amazon EC2 Instance Store & Elastic Block Store](https://d0.awsstatic.com/webinars/jp/pdf/services/20140129_AWS-Meister-Reloaded-ephemeral-ebs-public.pdf)
+      + [Amazon EBS](https://d0.awsstatic.com/webinars/jp/pdf/services/20160427_AWS-BlackBelt-EBS-public.pdf)
   + ストレージ
-    + S3
+    + S3  
+      [Amazon S3](https://d0.awsstatic.com/webinars/jp/pdf/services/20170419_AWS-BlackBelt-S3.pdf)
     + Glacier
+      + [Amazon Glacier](https://d0.awsstatic.com/webinars/jp/pdf/services/20121112_AWS-Meister-Reloaded-Glacier-public.pdf)
+      + [Amazon Glacier 機能編](https://d0.awsstatic.com/webinars/jp/pdf/services/Amazon_Glacier_20120828.pdf)
   + データベース
-    + RDS
+    + RDS  
+      + [Amazon RDS](https://d0.awsstatic.com/webinars/jp/pdf/services/20170510_AWS-BlackBelt_RDS.pdf)
+      + [Amazon RDS Aurora](https://d0.awsstatic.com/webinars/jp/pdf/services/20160729_AWS-BlackBelt-Aurora-public.pdf)
     + ElastiCache
+      + [Amazon ElastiCache](https://d0.awsstatic.com/webinars/jp/pdf/services/20160824-AWS_BlackBelt-ElastiCache.pdf)
+      + [Amazon ElastiCache Redis QA資料](https://d0.awsstatic.com/webinars/jp/pdf/services/20131107_ElastiCache-for-Redis-QA.pdf)
     + DynamoDB
+      + [Amazon DynamoDB](https://d0.awsstatic.com/webinars/jp/pdf/services/20150805_aws-blackbelt-dynamodb.pdf)
   + 監視と通知
-    + CloudWatch
+    + CloudWatch  
+      [Amazon CloudWatch](https://d0.awsstatic.com/webinars/jp/pdf/services/20160706_AWS_BlackBelt-CloudWatch.pdf)
     + SNS
+      + [Amazon SNS Amazon SNS/SQS](https://d0.awsstatic.com/webinars/jp/pdf/services/20160120_aws-blackbelt-sqs-sns-public.pdf)
+      + [Amazon SNS モバイルプッシュ通知](https://d0.awsstatic.com/webinars/jp/pdf/services/20150311_AWS-Black-Belt-SNSMobilePush-public.pdf)
   + 拡張性、分散、並列処理
     + ELB
-    + Auto Scaling
-    + SQS
+      + [Elastic Load Balancing](https://d0.awsstatic.com/webinars/jp/pdf/services/20161012_AWS-BlackBelt-ELBUpdate.pdf)
+      + [Elastic Load Balancing ロードバランサと Socket 接続を使用したイベント通知サーバの負荷分散](https://d0.awsstatic.com/webinars/jp/pdf/services/20120921_WebSocket_on_AWS.pdf)
+      + [Elastic Load Balancing ELBを評価するためのベストプラクティス](http://d36cz9buwru1tt.cloudfront.net/jp/documentation/BestPracticesInEvaluatingELB-ja-final.pdf)
+    + Auto Scaling  
+      [Auto Scaling](https://d0.awsstatic.com/webinars/jp/pdf/services/20170315_AWS-BlackBelt-AutoScaling.pdf)
+    + SQS  
+      [Amazon SQS Amazon SNS/SQS](https://d0.awsstatic.com/webinars/jp/pdf/services/20160120_aws-blackbelt-sqs-sns-public.pdf)
     + SWF
   + DNSとコンテンツ配信
     + Route 53  
@@ -58,7 +75,7 @@
     + オンデマンドインスタンス
     + リザーブドインスタンス  
       [Amazon EC2 リザーブドインスタンス](https://d0.awsstatic.com/webinars/jp/pdf/services/20161011_AWS-BlackBelt-cost-reduction.pdf)
-    + スポットインスタンス
+    + スポットインスタンス  
       [Amazon EC2 スポットインスタンス](https://d0.awsstatic.com/webinars/jp/pdf/services/20161109_AWS-BlackBelt-SpotInstances_public_1121_update.pdf)
 * Cloudデザインパターン
   http://aws.clouddesignpattern.org/index.php/%E3%83%A1%E3%82%A4%E3%83%B3%E3%83%9A%E3%83%BC%E3%82%B8  
