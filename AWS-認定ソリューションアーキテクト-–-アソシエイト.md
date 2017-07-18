@@ -10,8 +10,8 @@
 * 試験ガイド（ブループリント）  
   https://aws.amazon.com/jp/certification/certified-solutions-architect-associate/
 * 書籍
-  + 合格対策 AWS認定ソリューションアーキテクト - アソシエイト
-    新機能についてはカバーできないので、そこは気をつけたほうが良い(Uさん)
+  + 合格対策 AWS認定ソリューションアーキテクト - アソシエイト  
+    新機能についてはカバーできないので、そこは気をつけたほうが良い(by Uさん)
   + Amazon Web Services　定番業務システム12パターン設計ガイド  
     かなり評判がいいみたいだけど、プロフェッショナル向け？  
   + Amazon Web Service クラウドデザインパターン設計ガイド　改訂版  
