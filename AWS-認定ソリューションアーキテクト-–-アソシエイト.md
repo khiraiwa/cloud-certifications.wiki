@@ -133,5 +133,5 @@
 
 # 調査
 
-* IAM STS
-  http://qiita.com/khiraiwa/items/bd9d48b4189c6d45be0a
+* STS  
+  [AWS STSの勉強メモ](http://qiita.com/khiraiwa/items/bd9d48b4189c6d45be0a)
