@@ -136,3 +136,5 @@
 
 * STS  
   [AWS STSの勉強メモ](http://qiita.com/khiraiwa/items/bd9d48b4189c6d45be0a)
+* VPC
+  [AWS VPCの勉強メモ](http://qiita.com/khiraiwa/items/d2586ba26ccdad0233c8)
