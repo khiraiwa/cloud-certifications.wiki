@@ -139,5 +139,5 @@
 * VPC  
   - [AWS VPCの勉強メモ](http://qiita.com/khiraiwa/items/d2586ba26ccdad0233c8)
   - VPC Flow Logs, VPC Peeringで相手側のSecurityGroup指定, VPCエンドポイント for S3, VPN Connection
-* EC2
+* EC2  
   [AWS EC2やEBS周りの勉強メモ](http://qiita.com/khiraiwa/items/1bd88910ac95b7f0fb75)
