@@ -141,5 +141,5 @@
   - VPC Flow Logs, VPC Peeringで相手側のSecurityGroup指定, VPCエンドポイント for S3, VPN Connection
 * EC2  
   [AWS EC2やEBS周りの勉強メモ](http://qiita.com/khiraiwa/items/1bd88910ac95b7f0fb75)
-* S3, Glacier
+* S3, Glacier  
   [AWS S3, Glacierの勉強メモ](http://qiita.com/khiraiwa/items/93bc35ab5f073bddbe46)
